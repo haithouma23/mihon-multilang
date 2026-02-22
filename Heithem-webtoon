@@ -1,0 +1,71 @@
+{
+  "name": "MyWebtoonMultiLangRepo",
+  "extensions": [
+    {
+      "name": "Webtoon EN",
+      "id": "webtoon-en",
+      "type": "webtoon",
+      "lang": "en",
+      "base_url": "https://www.webtoons.com/en/",
+      "description": "Webtoon source - English",
+      "pagination": {
+        "page_param": "page",
+        "start_page": 1
+      },
+      "selectors": {
+        "list": ".card_lst > li",
+        "title": ".subj",
+        "url": "a",
+        "thumbnail": "img",
+        "chapter_list": ".episode_lst > li",
+        "chapter_title": ".subj",
+        "chapter_url": "a",
+        "page_images": ".viewer_img img"
+      }
+    },
+    {
+      "name": "Webtoon DE",
+      "id": "webtoon-de",
+      "type": "webtoon",
+      "lang": "de",
+      "base_url": "https://www.webtoons.com/de/",
+      "description": "Webtoon source - Deutsch",
+      "pagination": {
+        "page_param": "page",
+        "start_page": 1
+      },
+      "selectors": {
+        "list": ".card_lst > li",
+        "title": ".subj",
+        "url": "a",
+        "thumbnail": "img",
+        "chapter_list": ".episode_lst > li",
+        "chapter_title": ".subj",
+        "chapter_url": "a",
+        "page_images": ".viewer_img img"
+      }
+    },
+    {
+      "name": "Webtoon AR",
+      "id": "webtoon-ar",
+      "type": "webtoon",
+      "lang": "ar",
+      "base_url": "https://www.webtoons.com/ar/",
+      "description": "Webtoon source - Arabic",
+      "pagination": {
+        "page_param": "page",
+        "start_page": 1
+      },
+      "selectors": {
+        "list": ".card_lst > li",
+        "title": ".subj",
+        "url": "a",
+        "thumbnail": "img",
+        "chapter_list": ".episode_lst > li",
+        "chapter_title": ".subj",
+        "chapter_url": "a",
+        "page_images": ".viewer_img img"
+      }
+    }
+  ]
+}
